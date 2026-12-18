@@ -59,32 +59,7 @@
     .container { width: min(100% - 2rem, var(--max)); margin-inline: auto; }
     .narrow { width: min(100% - 2rem, 760px); margin-inline: auto; }
     .wide { width: min(100% - 2rem, 1360px); margin-inline: auto; }
-    .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.75rem;
-      font-size: 0.8rem;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--accent-dark);
-      margin-bottom: 1.25rem;
-    }
-    .eyebrow::before {
-      content: "";
-      width: 2rem;
-      height: 1px;
-      background: var(--accent);
-      flex: 0 0 auto;
-    }
-    .section-label {
-      font-size: 0.78rem;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--muted);
-      margin-bottom: 0.75rem;
-    }
+
     .lead { font-size: 1.08rem; color: var(--muted); max-width: 62ch; }
     .btn {
       display: inline-flex;
@@ -198,8 +173,8 @@
 
     /* Hero */
     .hero {
-      padding: 2.5rem 0 0;
-      background: linear-gradient(180deg, #f7f5f1 0%, #f2eee7 100%);
+      padding: 1.5rem 0 0;
+      background: #f7f5f1;
       border-bottom: 1px solid var(--line);
     }
     .hero-grid {
@@ -209,13 +184,11 @@
       gap: 2rem;
       align-items: end;
     }
-    .hero-copy { padding: 1rem 0 1rem; }
+    .hero-copy { padding: 0.5rem 0 1.25rem; max-width: 680px; }
     .hero-media {
       margin: 0;
-      border: 1px solid var(--line);
       background: #ddd6ca;
       overflow: hidden;
-      box-shadow: var(--shadow);
     }
     .hero-media img {
       width: 100%;
@@ -225,11 +198,10 @@
       filter: saturate(0.72) contrast(0.98) brightness(0.98);
     }
     .hero-media figcaption {
-      padding: 0.8rem 1rem;
-      font-size: 0.8rem;
+      padding: 0.6rem 0;
+      font-size: 0.82rem;
       color: var(--muted);
-      background: var(--paper);
-      border-top: 1px solid var(--line);
+      background: transparent;
     }
     .hero-copy .lead { margin-top: 1.5rem; margin-bottom: 2rem; max-width: 58ch; font-size: 1.1rem; }
     .hero-actions { display: flex; flex-wrap: wrap; gap: 0.9rem; margin-bottom: 2rem; }
@@ -256,12 +228,12 @@
       margin-top: 0.55rem;
       flex-shrink: 0;
     }
+    .hero-panel-wrap { padding-bottom: 0; }
     .hero-panel {
-      background: var(--paper);
-      border: 1px solid var(--line);
-      border-bottom: 0;
-      padding: 1.75rem;
-      box-shadow: var(--shadow);
+      padding: 1.75rem 0 0;
+      border-top: 1px solid var(--line);
+      margin-top: 0.25rem;
+      max-width: 980px;
     }
     .hero-panel h2 {
       font-size: 1.5rem;
@@ -296,7 +268,7 @@
     }
 
     /* Services / outcomes */
-    .outcomes { padding: 4.5rem 0; background: var(--paper); }
+    .outcomes { padding: 5.5rem 0 4rem; background: var(--paper); }
     .outcomes-top {
       width: min(100% - 2rem, 1360px);
       margin-inline: auto;
@@ -314,15 +286,12 @@
     }
     .outcome-visual {
       margin: 1.5rem 0 0;
-      border: 1px solid var(--line);
       overflow: hidden;
       background: #dcd6cb;
     }
     .outcome-visual img { width:100%; height:260px; object-fit:cover; filter:saturate(0.72) contrast(0.98); display:block; }
     .outcome-primary {
-      background: var(--bg);
-      border: 1px solid var(--line);
-      padding: 2rem;
+      padding: 0.5rem 0;
       min-height: 100%;
     }
     .outcome-primary .num {
@@ -388,7 +357,7 @@
     .support-line strong { color: var(--ink); }
 
     /* Trust + process */
-    .trust { padding: 4.5rem 0; background: #eeebe4; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .trust { padding: 3.75rem 0; background: #efebe3; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
     .trust-layout {
       width: min(100% - 2rem, 1360px);
       margin-inline: auto;
@@ -398,7 +367,7 @@
     .trust-copy h2 { margin-bottom: 1.25rem; }
     .trust-copy > p { color: var(--muted); max-width: 56ch; margin-bottom: 1.75rem; }
     .cred-grid { display: grid; gap: 1rem; }
-    .trust-photo { margin: 0 0 1.5rem; border:1px solid #cfc8bc; background:#ddd6ca; overflow:hidden; }
+    .trust-photo { margin: 0 0 1.5rem; background:#ddd6ca; overflow:hidden; }
     .trust-photo img { width:100%; height:280px; object-fit:cover; display:block; filter:saturate(0.72) contrast(0.98); }
     .trust-photo figcaption { padding:0.75rem 1rem; font-size:0.82rem; color:var(--muted); background:var(--paper); border-top:1px solid #cfc8bc; }
     .cred-item {
@@ -410,9 +379,7 @@
     .cred-item strong { font-size: 0.98rem; color: var(--ink); }
     .cred-item span { color: var(--muted); font-size: 0.92rem; }
     .process-panel {
-      background: var(--paper);
-      border: 1px solid var(--line);
-      padding: 1.75rem;
+      padding: 0.25rem 0;
     }
     .process-panel h3 {
       font-family: "Fraunces", Georgia, serif;
@@ -446,7 +413,7 @@
     .timeline-step p { margin: 0; color: var(--muted); font-size: 0.9rem; }
 
     /* About */
-    .about { padding: 4.5rem 0; background: var(--bg); }
+    .about { padding: 4.25rem 0 5rem; background: var(--bg); }
     .about-layout {
       width: min(100% - 2rem, var(--max));
       margin-inline: auto;
@@ -456,9 +423,7 @@
     .about-intro h2 { margin-bottom: 1.25rem; }
     .about-intro p { color: var(--muted); max-width: 60ch; }
     .about-aside {
-      background: var(--paper);
-      border: 1px solid var(--line);
-      padding: 1.75rem;
+      padding: 0;
     }
     .about-aside h3 {
       margin-bottom: 1rem;
@@ -468,7 +433,6 @@
     }
     .owner-photo {
       margin: 0 0 1.25rem;
-      border: 1px solid var(--line);
       background: #ddd6ca;
     }
     .owner-photo img { width:100%; height:320px; object-fit:cover; object-position:center 20%; filter:saturate(0.75) contrast(0.98); display:block; }
@@ -491,7 +455,7 @@
     .fact-list .v { color: var(--ink); font-weight: 500; }
 
     /* Area + FAQ */
-    .area-faq { padding: 4.5rem 0; background: var(--paper); border-top: 1px solid var(--line); }
+    .area-faq { padding: 3.5rem 0 4.75rem; background: var(--paper); border-top: 1px solid var(--line); }
     .area-faq-layout {
       width: min(100% - 2rem, var(--max));
       margin-inline: auto;
@@ -542,7 +506,7 @@
     .faq-answer p { margin: 0; color: var(--muted); font-size: 0.94rem; }
 
     /* Contact */
-    .contact { padding: 4.5rem 0; background: #f2eee7; border-top: 1px solid var(--line); }
+    .contact { padding: 4rem 0 4.5rem; background: #f2eee7; border-top: 1px solid var(--line); }
     .contact-layout {
       width: min(100% - 2rem, var(--max));
       margin-inline: auto;
@@ -552,7 +516,7 @@
     .contact-copy h2 { margin-bottom: 1.25rem; }
     .contact-copy > p { color: var(--muted); max-width: 52ch; margin-bottom: 1.75rem; }
     .contact-methods { display: grid; gap: 1rem; margin-bottom: 1.75rem; }
-    .contact-photo { margin:0 0 1.25rem; border:1px solid var(--line); background:#ddd6ca; overflow:hidden; }
+    .contact-photo { margin:0 0 1.25rem; background:#ddd6ca; overflow:hidden; }
     .contact-photo img { width:100%; height:240px; object-fit:cover; display:block; filter:saturate(0.72) contrast(0.98); }
     .contact-photo figcaption { padding:0.7rem 0.9rem; font-size:0.8rem; color:var(--muted); background:var(--paper); border-top:1px solid var(--line); }
     .contact-method {
@@ -570,9 +534,8 @@
     .contact-method a.tel:hover { border-color: var(--accent); }
     .contact-method p { margin: 0; color: var(--muted); font-size: 0.93rem; }
     .map-wrap {
-      border: 1px solid var(--line);
       background: #ddd7cc;
-      min-height: 280px;
+      min-height: 260px;
       overflow: hidden;
     }
     .map-wrap iframe {
@@ -584,10 +547,8 @@
       filter: saturate(0.2) contrast(0.98);
     }
     .form-card {
-      background: var(--paper);
-      border: 1px solid var(--line);
-      padding: 1.75rem;
-      box-shadow: var(--shadow);
+      background: transparent;
+      padding: 0;
     }
     .form-card h3 {
       font-family: "Fraunces", Georgia, serif;
@@ -668,25 +629,25 @@
     }
     @media (min-width: 980px) {
       .nav-links { display: flex; }
-      .hero { padding-top: 3.5rem; }
-      .hero-grid { grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); gap: 3rem; align-items: center; }
-      .hero-copy { padding: 2rem 0 3.5rem; }
+      .hero { padding-top: 2.25rem; }
+      .hero-grid { grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: 2.5rem; align-items: end; }
+      .hero-copy { padding: 1.25rem 0 2.5rem; }
       .hero-media img { min-height: 520px; }
-      .hero-panel { padding: 2.25rem; }
-      .outcomes-top { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 3rem; }
+      .hero-panel { padding: 2rem 0 0; margin-top: 0.5rem; }
+      .outcomes-top { grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr); gap: 2rem; margin-bottom: 2.75rem; }
       .outcomes-top p { justify-self: end; }
-      .outcomes-layout { grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); gap: 3rem; align-items: start; }
-      .outcome-primary { padding: 2.5rem; position: sticky; top: 96px; }
+      .outcomes-layout { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 2.5rem; align-items: start; }
+      .outcome-primary { padding: 0.5rem 0; position: sticky; top: 96px; }
       .outcome-row { grid-template-columns: minmax(0, 260px) minmax(0, 1fr); gap: 1.5rem; align-items: start; }
       .outcome-row p { padding-left: 0; }
-      .trust-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 3.5rem; align-items: start; }
-      .process-panel { padding: 2.25rem; }
-      .about-layout { grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: 3rem; align-items: start; }
-      .work-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .area-faq-layout { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 3.5rem; }
-      .contact-layout { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 3rem; align-items: start; }
-      .map-wrap, .map-wrap iframe { min-height: 320px; }
-      .form-card { padding: 2.25rem; }
+      .trust-layout { grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: 3rem; align-items: start; }
+      .process-panel { padding: 0.5rem 0 0; }
+      .about-layout { grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: 2.5rem; align-items: start; }
+      .work-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+      .area-faq-layout { grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); gap: 3rem; align-items: start; }
+      .contact-layout { grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr); gap: 2.75rem; align-items: start; }
+      .map-wrap, .map-wrap iframe { min-height: 280px; }
+      .form-card { padding: 0; }
     }
     @media (max-width: 699px) {
       .nav-cta span span { display: none; }
@@ -728,7 +689,6 @@
     <section class="hero" aria-labelledby="hero-heading">
       <div class="hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow">Brisbane termite damage repairs</p>
           <h1 id="hero-heading">Termite damage repaired properly, with less stress.</h1>
           <p class="lead">Ontime Termite Repairs helps Brisbane homeowners restore their homes after termite damage. Owner operated by Albert Robinson, we handle the repair work with practical advice, clear communication, and quality workmanship.</p>
           <div class="hero-actions">
@@ -747,9 +707,8 @@
           <figcaption>Real repair work by Ontime Termite Repairs.</figcaption>
         </figure>
       </div>
-      <div class="wide" style="padding-bottom:0;">
+      <div class="wide hero-panel-wrap">
         <aside class="hero-panel" aria-labelledby="next-steps-heading">
-          <p class="section-label">A clear way forward</p>
           <h2 id="next-steps-heading">What happens next</h2>
           <p>Termite damage can feel overwhelming. The repair process does not have to be.</p>
           <div class="panel-steps">
@@ -782,7 +741,6 @@
     <section class="outcomes" id="services" aria-labelledby="services-heading">
       <div class="outcomes-top">
         <div>
-          <p class="eyebrow">Repair services</p>
           <h2 id="services-heading">The right repairs for the damage you can see, and the damage behind it.</h2>
         </div>
         <p>Every home is different. Some jobs need careful carpentry repairs, others need internal rebuilds across kitchens, bathrooms, walls, or ceilings. The focus is always the same: make the affected areas safe, sound, and properly finished.</p>
@@ -838,7 +796,6 @@
     <section class="trust" id="process" aria-labelledby="trust-heading">
       <div class="trust-layout">
         <div class="trust-copy">
-          <p class="eyebrow">Why homeowners call Albert</p>
           <h2 id="trust-heading">Practical repair work, backed by real credentials.</h2>
           <p>When termite damage affects your home, you need more than reassurance. You need someone who understands the repair work, explains the options clearly, and treats the property with care.</p>
           <figure class="trust-photo">
@@ -865,7 +822,6 @@
           </div>
         </div>
         <div class="process-panel" aria-labelledby="process-heading">
-          <p class="section-label">The process</p>
           <h3 id="process-heading">Simple, clear, and handled properly.</h3>
           <p>A straightforward process helps you move from uncertainty to a repaired home.</p>
           <div class="timeline">
@@ -904,7 +860,6 @@
     <section class="about" id="about" aria-labelledby="about-heading">
       <div class="about-layout">
         <div class="about-intro">
-          <p class="eyebrow">About Ontime Termite Repairs</p>
           <h2 id="about-heading">A local specialist you can talk to directly.</h2>
           <p>Ontime Termite Repairs is a family business based in Calamvale, Brisbane. Albert Robinson has spent his working life in carpentry and property repair, helping homeowners restore homes affected by termite damage.</p>
           <p>The work is often in the parts of a home people rely on every day, like bathrooms, laundries, kitchens, walls, and ceilings. That is why the approach is practical: understand the damage, explain the options, minimise disruption, and complete the repair properly.</p>
@@ -939,7 +894,6 @@
     <section class="area-faq" aria-labelledby="area-heading">
       <div class="area-faq-layout">
         <div class="area-block">
-          <p class="eyebrow">Service area</p>
           <h2 id="area-heading">Brisbane focused, with wider South East Queensland coverage.</h2>
           <p>Based in Calamvale, Ontime Termite Repairs works across Brisbane and can also assist in surrounding areas depending on the job.</p>
           <ul class="area-tags" aria-label="Example service areas">
@@ -956,7 +910,6 @@
           <p class="area-note">Not sure if your suburb is covered? Call and we can confirm.</p>
         </div>
         <div class="faq-block" aria-labelledby="faq-heading">
-          <p class="eyebrow">Common questions</p>
           <h2 id="faq-heading">A few things homeowners often ask.</h2>
           <div class="faq-list">
             <details class="faq-item">
@@ -990,7 +943,6 @@
     <section class="contact" id="contact" aria-labelledby="contact-heading">
       <div class="contact-layout">
         <div class="contact-copy">
-          <p class="eyebrow">Get a quote</p>
           <h2 id="contact-heading">Talk to Albert about the repair work.</h2>
           <p>Whether the damage is small or extensive, the first step is a conversation. Call for practical advice or send through a quote request and we will work out the next step.</p>
           <figure class="contact-photo">
@@ -1017,7 +969,6 @@
           </div>
         </div>
         <div class="form-card" id="quote-form">
-          <p class="section-label">Quote request</p>
           <h3>Request a free quote</h3>
           <p>Share a few details and your email app will open a ready-to-send enquiry to Albert.</p>
           <form class="quote-form" action="mailto:albert@ontimeconstructions.com.au" method="post" enctype="text/plain">
