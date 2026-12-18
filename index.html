@@ -133,9 +133,15 @@
     .brand {
       text-decoration: none;
       display: inline-flex;
-      flex-direction: column;
-      gap: 0.15rem;
+      align-items: center;
+      gap: 0.75rem;
       flex-shrink: 0;
+    }
+    .brand-logo {
+      width: 180px;
+      max-width: 42vw;
+      height: auto;
+      display: block;
     }
     .brand-name {
       font-family: "Fraunces", Georgia, serif;
@@ -203,7 +209,28 @@
       gap: 2rem;
       align-items: end;
     }
-    .hero-copy { padding: 1rem 0 2.5rem; }
+    .hero-copy { padding: 1rem 0 1rem; }
+    .hero-media {
+      margin: 0;
+      border: 1px solid var(--line);
+      background: #ddd6ca;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+    .hero-media img {
+      width: 100%;
+      height: 100%;
+      min-height: 320px;
+      object-fit: cover;
+      filter: saturate(0.72) contrast(0.98) brightness(0.98);
+    }
+    .hero-media figcaption {
+      padding: 0.8rem 1rem;
+      font-size: 0.8rem;
+      color: var(--muted);
+      background: var(--paper);
+      border-top: 1px solid var(--line);
+    }
     .hero-copy .lead { margin-top: 1.5rem; margin-bottom: 2rem; max-width: 58ch; font-size: 1.1rem; }
     .hero-actions { display: flex; flex-wrap: wrap; gap: 0.9rem; margin-bottom: 2rem; }
     .hero-points {
@@ -285,6 +312,13 @@
       display: grid;
       gap: 1.5rem;
     }
+    .outcome-visual {
+      margin: 1.5rem 0 0;
+      border: 1px solid var(--line);
+      overflow: hidden;
+      background: #dcd6cb;
+    }
+    .outcome-visual img { width:100%; height:260px; object-fit:cover; filter:saturate(0.72) contrast(0.98); display:block; }
     .outcome-primary {
       background: var(--bg);
       border: 1px solid var(--line);
@@ -364,6 +398,9 @@
     .trust-copy h2 { margin-bottom: 1.25rem; }
     .trust-copy > p { color: var(--muted); max-width: 56ch; margin-bottom: 1.75rem; }
     .cred-grid { display: grid; gap: 1rem; }
+    .trust-photo { margin: 0 0 1.5rem; border:1px solid #cfc8bc; background:#ddd6ca; overflow:hidden; }
+    .trust-photo img { width:100%; height:280px; object-fit:cover; display:block; filter:saturate(0.72) contrast(0.98); }
+    .trust-photo figcaption { padding:0.75rem 1rem; font-size:0.82rem; color:var(--muted); background:var(--paper); border-top:1px solid #cfc8bc; }
     .cred-item {
       padding: 1.1rem 0;
       border-top: 1px solid #cfc8bc;
@@ -429,6 +466,17 @@
       text-transform: uppercase;
       letter-spacing: 0.08em;
     }
+    .owner-photo {
+      margin: 0 0 1.25rem;
+      border: 1px solid var(--line);
+      background: #ddd6ca;
+    }
+    .owner-photo img { width:100%; height:320px; object-fit:cover; object-position:center 20%; filter:saturate(0.75) contrast(0.98); display:block; }
+    .owner-photo figcaption { padding:0.75rem 1rem; font-size:0.82rem; color:var(--muted); border-top:1px solid var(--line); background:var(--bg); }
+    .work-strip { margin-top:2rem; display:grid; gap:1rem; }
+    .work-strip figure { margin:0; border:1px solid var(--line); background:#ddd6ca; overflow:hidden; }
+    .work-strip img { width:100%; height:220px; object-fit:cover; display:block; filter:saturate(0.72) contrast(0.98); }
+    .work-strip figcaption { padding:0.7rem 0.9rem; font-size:0.8rem; color:var(--muted); background:var(--paper); border-top:1px solid var(--line); }
     .fact-list { display: grid; gap: 0.9rem; }
     .fact-list li {
       display: grid;
@@ -504,6 +552,9 @@
     .contact-copy h2 { margin-bottom: 1.25rem; }
     .contact-copy > p { color: var(--muted); max-width: 52ch; margin-bottom: 1.75rem; }
     .contact-methods { display: grid; gap: 1rem; margin-bottom: 1.75rem; }
+    .contact-photo { margin:0 0 1.25rem; border:1px solid var(--line); background:#ddd6ca; overflow:hidden; }
+    .contact-photo img { width:100%; height:240px; object-fit:cover; display:block; filter:saturate(0.72) contrast(0.98); }
+    .contact-photo figcaption { padding:0.7rem 0.9rem; font-size:0.8rem; color:var(--muted); background:var(--paper); border-top:1px solid var(--line); }
     .contact-method {
       padding: 1rem 0;
       border-top: 1px solid #ccc6ba;
@@ -582,6 +633,7 @@
     }
     .footer-brand .brand-name { color: #f5f3ee; font-size: 1.6rem; }
     .footer-brand p { color: #b8beb4; margin: 1rem 0 0; max-width: 34ch; font-size: 0.94rem; }
+    .footer-logo { width:180px; height:auto; display:block; filter:brightness(0) invert(1) opacity(0.92); }
     .footer-col h3 {
       font-size: 0.76rem;
       text-transform: uppercase;
@@ -617,8 +669,9 @@
     @media (min-width: 980px) {
       .nav-links { display: flex; }
       .hero { padding-top: 3.5rem; }
-      .hero-grid { grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr); gap: 3rem; }
+      .hero-grid { grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); gap: 3rem; align-items: center; }
       .hero-copy { padding: 2rem 0 3.5rem; }
+      .hero-media img { min-height: 520px; }
       .hero-panel { padding: 2.25rem; }
       .outcomes-top { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 3rem; }
       .outcomes-top p { justify-self: end; }
@@ -629,6 +682,7 @@
       .trust-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 3.5rem; align-items: start; }
       .process-panel { padding: 2.25rem; }
       .about-layout { grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: 3rem; align-items: start; }
+      .work-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .area-faq-layout { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 3.5rem; }
       .contact-layout { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 3rem; align-items: start; }
       .map-wrap, .map-wrap iframe { min-height: 320px; }
@@ -654,8 +708,7 @@
   <header class="site-header">
     <div class="nav-wrap">
       <a class="brand" href="#top" aria-label="Ontime Termite Repairs home">
-        <span class="brand-name">Ontime Termite Repairs</span>
-        <span class="brand-tag">Termite damage repair specialist</span>
+        <img class="brand-logo" src="https://ontimetermiterepairs.com.au/wp-content/uploads/2018/11/Logo-A.png" alt="Ontime Termite Repairs logo" width="491" height="194">
       </a>
       <nav class="nav-links" aria-label="Primary">
         <a href="#services">Services</a>
@@ -689,6 +742,12 @@
             <li>Brisbane based, servicing wider South East Queensland</li>
           </ul>
         </div>
+        <figure class="hero-media">
+          <img src="https://ontimetermiterepairs.com.au/wp-content/uploads/2018/11/44-DSC_0264-451x316.jpg" alt="Timber repair work on a Brisbane home after termite damage" width="451" height="316" fetchpriority="high" decoding="async">
+          <figcaption>Real repair work by Ontime Termite Repairs.</figcaption>
+        </figure>
+      </div>
+      <div class="wide" style="padding-bottom:0;">
         <aside class="hero-panel" aria-labelledby="next-steps-heading">
           <p class="section-label">A clear way forward</p>
           <h2 id="next-steps-heading">What happens next</h2>
@@ -739,6 +798,9 @@
             <li>Owner operated, practical communication</li>
             <li>Residential repair and renovation support</li>
           </ul>
+          <figure class="outcome-visual">
+            <img src="https://ontimetermiterepairs.com.au/wp-content/uploads/2018/11/original_1024163458-451x316.jpg" alt="Renovation and repair work completed by Ontime Termite Repairs" width="451" height="316" loading="lazy" decoding="async">
+          </figure>
         </div>
         <div class="outcome-secondary">
           <div class="outcome-row">
@@ -779,6 +841,10 @@
           <p class="eyebrow">Why homeowners call Albert</p>
           <h2 id="trust-heading">Practical repair work, backed by real credentials.</h2>
           <p>When termite damage affects your home, you need more than reassurance. You need someone who understands the repair work, explains the options clearly, and treats the property with care.</p>
+          <figure class="trust-photo">
+            <img src="https://ontimetermiterepairs.com.au/wp-content/uploads/2018/11/35-IMG_3430-451x316.jpg" alt="Termite damage repair work in progress" width="451" height="316" loading="lazy" decoding="async">
+            <figcaption>Repair work documented on the Ontime Termite Repairs site.</figcaption>
+          </figure>
           <div class="cred-grid">
             <div class="cred-item">
               <strong>Owner operated</strong>
@@ -843,8 +909,22 @@
           <p>Ontime Termite Repairs is a family business based in Calamvale, Brisbane. Albert Robinson has spent his working life in carpentry and property repair, helping homeowners restore homes affected by termite damage.</p>
           <p>The work is often in the parts of a home people rely on every day, like bathrooms, laundries, kitchens, walls, and ceilings. That is why the approach is practical: understand the damage, explain the options, minimise disruption, and complete the repair properly.</p>
           <p>Ontime also handles broader renovation and repair work, which helps when termite damage leads into related carpentry, plastering, or rebuild needs.</p>
+          <div class="work-strip" aria-label="Examples of repair work">
+            <figure>
+              <img src="https://ontimetermiterepairs.com.au/wp-content/uploads/2018/11/original_719818573-451x316.jpg" alt="Bathroom repair and restoration work" width="451" height="316" loading="lazy" decoding="async">
+              <figcaption>Bathroom and wet-area repairs.</figcaption>
+            </figure>
+            <figure>
+              <img src="https://ontimetermiterepairs.com.au/wp-content/uploads/2018/11/47-DSC_0426-451x316.jpg" alt="Timber structural repair work after termite damage" width="451" height="316" loading="lazy" decoding="async">
+              <figcaption>Structural and carpentry repairs.</figcaption>
+            </figure>
+          </div>
         </div>
         <aside class="about-aside" aria-label="Business details">
+          <figure class="owner-photo">
+            <img src="https://ontimetermiterepairs.com.au/wp-content/uploads/2018/11/albert.jpg" alt="Albert Robinson, owner of Ontime Termite Repairs" width="768" height="512" loading="lazy" decoding="async">
+            <figcaption>Albert Robinson, owner and carpenter.</figcaption>
+          </figure>
           <h3>Business details</h3>
           <ul class="fact-list">
             <li><span class="k">Owner</span><span class="v">Albert Robinson</span></li>
@@ -913,6 +993,10 @@
           <p class="eyebrow">Get a quote</p>
           <h2 id="contact-heading">Talk to Albert about the repair work.</h2>
           <p>Whether the damage is small or extensive, the first step is a conversation. Call for practical advice or send through a quote request and we will work out the next step.</p>
+          <figure class="contact-photo">
+            <img src="https://ontimetermiterepairs.com.au/wp-content/uploads/2018/11/original_119843548-451x316.jpg" alt="Completed repair work by Ontime Termite Repairs" width="451" height="316" loading="lazy" decoding="async">
+            <figcaption>Real project photo from the Ontime Termite Repairs website.</figcaption>
+          </figure>
           <div class="contact-methods">
             <div class="contact-method">
               <span class="label">Call</span>
@@ -981,7 +1065,7 @@
   <footer class="site-footer">
     <div class="footer-layout">
       <div class="footer-brand">
-        <div class="brand-name">Ontime Termite Repairs</div>
+        <img class="footer-logo" src="https://ontimetermiterepairs.com.au/wp-content/uploads/2018/11/Logo-A.png" alt="Ontime Termite Repairs logo" width="491" height="194" loading="lazy" decoding="async">
         <p>Termite damage repair and restoration for Brisbane homes. Owner operated by Albert Robinson.</p>
       </div>
       <div class="footer-col">
